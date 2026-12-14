@@ -1,0 +1,10 @@
+﻿  main.cpp
+D:\Програмирование\С++\TImbe\Project1\main.cpp(87,38): warning C4244: 'initializing': conversion from 'float' to 'unsigned int', possible loss of data
+D:\Програмирование\С++\TImbe\Project1\main.cpp(88,36): warning C4244: 'initializing': conversion from 'float' to 'unsigned int', possible loss of data
+D:\Програмирование\С++\TImbe\Project1\main.cpp(89,36): warning C4244: 'initializing': conversion from 'float' to 'unsigned int', possible loss of data
+D:\Програмирование\С++\TImbe\Project1\main.cpp(218,15): warning C4244: 'argument': conversion from 'time_t' to 'unsigned int', possible loss of data
+D:\Програмирование\С++\TImbe\Project1\main.cpp(250,29): warning C4244: 'argument': conversion from 'const float' to 'unsigned int', possible loss of data
+D:\Програмирование\С++\TImbe\Project1\main.cpp(250,18): warning C4244: 'argument': conversion from 'const float' to 'unsigned int', possible loss of data
+D:\Програмирование\С++\TImbe\Project1\main.cpp(557,30): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
+D:\Програмирование\С++\TImbe\Project1\main.cpp(577,30): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
+  Project1.vcxproj -> D:\Програмирование\С++\TImbe\x64\Debug\Project1.exe
